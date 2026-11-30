@@ -321,8 +321,8 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-189" edge="1" parent="1" source="lMhVD1ArkaaKOvsgzZNi-170" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;curveGeometry=1;curved=1;" target="lMhVD1ArkaaKOvsgzZNi-187">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-192" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;i&gt;S&lt;/i&gt;&lt;sub&gt;t&lt;/sub&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="294" y="183" as="geometry" />
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-192" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 16px;&quot;&gt;&lt;i style=&quot;&quot;&gt;S&lt;/i&gt;&lt;sub style=&quot;&quot;&gt;t&lt;/sub&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="291.5" y="190" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
