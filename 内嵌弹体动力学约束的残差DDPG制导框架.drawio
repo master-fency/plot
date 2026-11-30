@@ -338,11 +338,23 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-25" parent="lMhVD1ArkaaKOvsgzZNi-196" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="\(a_{PN} = N |\dot{R}| \dot{q}\)" vertex="1">
           <mxGeometry height="30" width="93" x="0.07999999999998408" y="11" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-200" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#2593A6;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#f5f5f5;fontFamily=Times New Roman;" value="First-Order Autopilot" vertex="1">
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-204" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="41" width="130" x="838" y="228.26999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-201" parent="lMhVD1ArkaaKOvsgzZNi-204" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#2593A6;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#f5f5f5;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Target Maneuver&lt;/font&gt;" vertex="1">
+          <mxGeometry height="41" width="130" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-203" parent="lMhVD1ArkaaKOvsgzZNi-204" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="\(\theta_T = \theta_{T0} + A \sin(\omega t)\)" vertex="1">
+          <mxGeometry height="30" width="110" x="10" y="10.590000000000032" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-205" connectable="0" parent="1" style="group" value="" vertex="1">
           <mxGeometry height="41" width="130" x="836" y="140.5" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-201" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#2593A6;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#f5f5f5;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Target Maneuver&lt;/font&gt;" vertex="1">
-          <mxGeometry height="41" width="130" x="838" y="228.26999999999998" as="geometry" />
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-200" parent="lMhVD1ArkaaKOvsgzZNi-205" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#2593A6;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#f5f5f5;fontFamily=Times New Roman;" value="First-Order Autopilot" vertex="1">
+          <mxGeometry height="41" width="130" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-202" parent="lMhVD1ArkaaKOvsgzZNi-205" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="\(\dot{a}_M = (u_t - a_M)/\tau_M\)" vertex="1">
+          <mxGeometry height="30" width="110" x="12" y="11" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
