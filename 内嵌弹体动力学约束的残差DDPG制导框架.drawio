@@ -476,7 +476,7 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-255" connectable="0" parent="1" style="group" value="" vertex="1">
           <mxGeometry height="56.8" width="124" x="592" y="575" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-256" parent="lMhVD1ArkaaKOvsgzZNi-255" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9999FF;strokeWidth=1.10236;verticalAlign=top;fontFamily=Times New Roman;" value="&lt;b&gt;Target Actor&amp;nbsp;&lt;/b&gt;" vertex="1">
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-256" parent="lMhVD1ArkaaKOvsgzZNi-255" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9999FF;strokeWidth=1.10236;verticalAlign=top;fontFamily=Times New Roman;" value="&lt;b&gt;Target Networks&lt;/b&gt;" vertex="1">
           <mxGeometry height="56.80000000000003" width="124" as="geometry" />
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-257" parent="lMhVD1ArkaaKOvsgzZNi-255" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="2–128–64–1&lt;br&gt;delayed update 1:4" vertex="1">
