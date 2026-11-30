@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="DQx1RvdgRGbZVN2MaJY0">
-    <mxGraphModel dx="391" dy="217" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="1" shadow="0">
+    <mxGraphModel dx="1172" dy="650" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="1" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -46,10 +46,10 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#66B2FF;strokeWidth=1.10236;verticalAlign=top;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Normalized State &lt;i&gt;S&lt;sub&gt;t&lt;/sub&gt;&lt;/i&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="81" width="181" x="58.5" y="241" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="Range Rate &lt;i&gt;\(\dot{R}/a_s\)&lt;/i&gt;" vertex="1">
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="Range rate:&amp;nbsp;&lt;i&gt;\(\dot{R}/a_s\)&lt;/i&gt;" vertex="1">
           <mxGeometry height="30" width="159.5" x="69.63" y="269.22" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="Range Rate &lt;i&gt;\(\tanh(\dot{q}/\dot{q}_{ref})\)&lt;/i&gt;" vertex="1">
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="Range rate:&amp;nbsp;&lt;i&gt;\(\tanh(\dot{q}/\dot{q}_{ref})\)&lt;/i&gt;" vertex="1">
           <mxGeometry height="30" width="159.5" x="68.88" y="289.5" as="geometry" />
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;verticalAlign=top;fillColor=light-dark(#edf8f1, #1d293b);strokeColor=light-dark(#3b9564, #5c79a3);strokeWidth=1.5748;arcSize=10;fontSize=14;" value="&lt;p style=&quot;margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Physics-Informed Residual Guidance&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;" vertex="1">
