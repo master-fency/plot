@@ -43,7 +43,7 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;rotation=0;" value="&lt;p style=&quot;margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(93, 116, 135);&quot;&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;target&lt;/font&gt;&lt;/span&gt;&lt;/p&gt;" vertex="1">
           <mxGeometry height="30" width="60" x="188" y="149" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#66B2FF;strokeWidth=1.10236;verticalAlign=top;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Normalized State &lt;i&gt;S&lt;sub&gt;t&lt;/sub&gt;&lt;/i&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#66B2FF;strokeWidth=1.10236;verticalAlign=top;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;Normalized State &lt;i&gt;S&lt;sub&gt;t&lt;/sub&gt;&lt;/i&gt;&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="81" width="181" x="58.5" y="241" as="geometry" />
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="Range rate:&amp;nbsp;&lt;i&gt;\(\dot{R}/a_s\)&lt;/i&gt;" vertex="1">
@@ -61,7 +61,7 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-167" connectable="0" parent="1" style="group" value="" vertex="1">
           <mxGeometry height="135.47000000000003" width="142.5" x="297.5" y="186.53" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-27" parent="lMhVD1ArkaaKOvsgzZNi-167" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#E67E22;strokeWidth=1.10236;verticalAlign=top;arcSize=7;spacing=-5.874003999999999;fillColor=#FFF2E6;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Actor \(\mu_{\theta}(s_t)\)&lt;/font&gt;" vertex="1">
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-27" parent="lMhVD1ArkaaKOvsgzZNi-167" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#E67E22;strokeWidth=1.10236;verticalAlign=top;arcSize=7;spacing=-5.874003999999999;fillColor=#FFF2E6;fontStyle=1" value="&lt;font face=&quot;Times New Roman&quot;&gt;Actor \(\mu_{\theta}(s_t)\)&lt;/font&gt;" vertex="1">
           <mxGeometry height="135.47" width="142.5" as="geometry" />
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-164" connectable="0" parent="lMhVD1ArkaaKOvsgzZNi-167" style="group" value="" vertex="1">
@@ -273,7 +273,7 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-177" connectable="0" parent="1" style="group" value="" vertex="1">
           <mxGeometry height="41" width="116" x="456" y="255.72999999999996" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-170" parent="lMhVD1ArkaaKOvsgzZNi-177" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#DD7921;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#FFF9F3;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Residual Limit&lt;/font&gt;" vertex="1">
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-170" parent="lMhVD1ArkaaKOvsgzZNi-177" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#DD7921;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#FFF9F3;fontStyle=1" value="&lt;font face=&quot;Times New Roman&quot;&gt;Residual Limit&lt;/font&gt;" vertex="1">
           <mxGeometry height="41" width="116" as="geometry" />
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-172" parent="lMhVD1ArkaaKOvsgzZNi-177" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="\(a_{res} = a^{res}_{max} \times \mu_{\theta}(s_t)\)" vertex="1">
@@ -282,7 +282,7 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-178" connectable="0" parent="1" style="group" value="" vertex="1">
           <mxGeometry height="40.99999999999997" width="124" x="589" y="255" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-173" parent="lMhVD1ArkaaKOvsgzZNi-178" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#DD7921;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#FFF9F3;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Speed Gate&lt;/font&gt;" vertex="1">
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-173" parent="lMhVD1ArkaaKOvsgzZNi-178" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#DD7921;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#FFF9F3;fontStyle=1" value="&lt;font face=&quot;Times New Roman&quot;&gt;Speed Gate&lt;/font&gt;" vertex="1">
           <mxGeometry height="41" width="124" as="geometry" />
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-174" parent="lMhVD1ArkaaKOvsgzZNi-178" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="\(g(V) = \min(1, V/V_{ref})\)" vertex="1">
@@ -291,7 +291,7 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-181" connectable="0" parent="1" style="group" value="" vertex="1">
           <mxGeometry height="41" width="228" x="469" y="130" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-175" parent="lMhVD1ArkaaKOvsgzZNi-181" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#E67E22;strokeWidth=1.10236;verticalAlign=top;arcSize=7;spacing=-5.874003999999999;fillColor=#FFF2E6;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Command Fusion&lt;/font&gt;" vertex="1">
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-175" parent="lMhVD1ArkaaKOvsgzZNi-181" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#E67E22;strokeWidth=1.10236;verticalAlign=top;arcSize=7;spacing=-5.874003999999999;fillColor=#FFF2E6;fontStyle=1" value="&lt;font face=&quot;Times New Roman&quot;&gt;Command Fusion&lt;/font&gt;" vertex="1">
           <mxGeometry height="41" width="228" as="geometry" />
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-176" parent="lMhVD1ArkaaKOvsgzZNi-181" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="\(u_t = \text{clip}([a_{PN} + g(V)a_{res}], -a_{max}, a_{max})\)" vertex="1">
@@ -330,7 +330,7 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-196" connectable="0" parent="1" style="group" value="" vertex="1">
           <mxGeometry height="41" width="93.07999999999998" x="322.25" y="130" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-24" parent="lMhVD1ArkaaKOvsgzZNi-196" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#666666;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#f5f5f5;fontColor=#333333;" value="&lt;font face=&quot;Times New Roman&quot;&gt;PN Baseline&lt;/font&gt;" vertex="1">
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-24" parent="lMhVD1ArkaaKOvsgzZNi-196" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#666666;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#f5f5f5;fontColor=#333333;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b&gt;PN Baseline&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="41" width="93" as="geometry" />
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-25" parent="lMhVD1ArkaaKOvsgzZNi-196" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="\(a_{PN} = N |\dot{R}| \dot{q}\)" vertex="1">
@@ -345,7 +345,7 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-204" connectable="0" parent="lMhVD1ArkaaKOvsgzZNi-223" style="group" value="" vertex="1">
           <mxGeometry height="41" width="130" x="24" y="135.91999999999996" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-201" parent="lMhVD1ArkaaKOvsgzZNi-204" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#2593A6;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#f5f5f5;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Target Maneuver&lt;/font&gt;" vertex="1">
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-201" parent="lMhVD1ArkaaKOvsgzZNi-204" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#2593A6;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#f5f5f5;fontStyle=1" value="&lt;font face=&quot;Times New Roman&quot;&gt;Target Maneuver&lt;/font&gt;" vertex="1">
           <mxGeometry height="41" width="130" as="geometry" />
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-203" parent="lMhVD1ArkaaKOvsgzZNi-204" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="\(\theta_T = \theta_{T0} + A \sin(\omega t)\)" vertex="1">
@@ -354,7 +354,7 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-205" connectable="0" parent="lMhVD1ArkaaKOvsgzZNi-223" style="group" value="" vertex="1">
           <mxGeometry height="41" width="130" x="24" y="41.449999999999974" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-200" parent="lMhVD1ArkaaKOvsgzZNi-205" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#2593A6;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#f5f5f5;fontFamily=Times New Roman;" value="First-Order Autopilot" vertex="1">
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-200" parent="lMhVD1ArkaaKOvsgzZNi-205" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#2593A6;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#f5f5f5;fontFamily=Times New Roman;fontStyle=1" value="First-Order Autopilot" vertex="1">
           <mxGeometry height="41" width="130" as="geometry" />
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-202" parent="lMhVD1ArkaaKOvsgzZNi-205" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="\(\dot{a}_M = (u_t - a_M)/\tau_M\)" vertex="1">
@@ -363,7 +363,7 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-212" connectable="0" parent="lMhVD1ArkaaKOvsgzZNi-223" style="group" value="" vertex="1">
           <mxGeometry height="135.47" width="153" x="183" y="41.45000000000003" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-206" parent="lMhVD1ArkaaKOvsgzZNi-212" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1.10236;verticalAlign=top;arcSize=7;spacing=-5.874003999999999;fillColor=light-dark(#f8feff, #1d293b);strokeColor=light-dark(#2593a6, #5c79a3);container=0;spacingTop=0;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Actor \(\mu_{\theta}(s_t)\)&lt;/font&gt;" vertex="1">
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-206" parent="lMhVD1ArkaaKOvsgzZNi-212" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1.10236;verticalAlign=top;arcSize=7;spacing=-5.874003999999999;fillColor=light-dark(#f8feff, #1d293b);strokeColor=light-dark(#2593a6, #5c79a3);container=0;spacingTop=0;fontStyle=1" value="&lt;font face=&quot;Times New Roman&quot;&gt;Actor \(\mu_{\theta}(s_t)\)&lt;/font&gt;" vertex="1">
           <mxGeometry height="135.47" width="153" as="geometry" />
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-207" parent="lMhVD1ArkaaKOvsgzZNi-212" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;spacing=0;spacingLeft=-33.4645;container=0;" value="&lt;ul style=&quot;line-height: 150%;&quot;&gt;&lt;li&gt;&lt;p style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;Variable Mass &amp;amp; Thrust&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;ISA Atmosphere&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;Aerodynamic Lookup&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;Angle-of-Attack Limit&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;Relative Kinematics&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
