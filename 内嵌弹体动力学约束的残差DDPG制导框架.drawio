@@ -479,8 +479,8 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-256" parent="lMhVD1ArkaaKOvsgzZNi-255" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9999FF;strokeWidth=1.10236;verticalAlign=top;fontFamily=Times New Roman;" value="&lt;b&gt;Target Networks&lt;/b&gt;" vertex="1">
           <mxGeometry height="56.80000000000003" width="124" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-257" parent="lMhVD1ArkaaKOvsgzZNi-255" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="2–128–64–1&lt;br&gt;delayed update 1:4" vertex="1">
-          <mxGeometry height="23.89901823281909" width="104.00498320875313" x="9.997508395623422" y="26.68723702664798" as="geometry" />
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-257" parent="lMhVD1ArkaaKOvsgzZNi-255" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="&lt;i&gt;μθ&lt;/i&gt;′,&amp;nbsp;&lt;i&gt;Qω&lt;/i&gt;′&lt;br&gt;soft update τ = 0.005" vertex="1">
+          <mxGeometry height="31.5" width="104" x="10" y="22.830000000000002" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
