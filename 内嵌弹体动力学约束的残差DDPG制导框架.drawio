@@ -4,8 +4,8 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="EQq9MQaGPXLR0supbqfP-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;" value="Miss+" vertex="1">
-          <mxGeometry height="52" width="389" x="353" y="96" as="geometry" />
+        <mxCell id="EQq9MQaGPXLR0supbqfP-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5748;" value="&lt;p style=&quot;language:zh-CN;margin-top:0pt;margin-bottom:0pt;margin-left:0in; text-align:left;direction:ltr;unicode-bidi:embed;mso-line-break-override:none; word-break:normal;punctuation-wrap:hanging&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;&lt;b&gt;Engagement &amp;amp; Measured State&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="281" width="200" x="103" y="100" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
