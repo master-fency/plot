@@ -58,15 +58,6 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-191" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;strokeColor=#B5739D;dashed=1;dashPattern=8 8;strokeWidth=1.10236;arcSize=8;" value="" vertex="1">
           <mxGeometry height="135.47" width="264" x="506" y="191.53" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-26" connectable="0" parent="1" style="group;spacing=-9.811003999999999;" value="" vertex="1">
-          <mxGeometry height="46" width="159.5" x="343" y="135" as="geometry" />
-        </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-24" parent="lMhVD1ArkaaKOvsgzZNi-26" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#666666;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#f5f5f5;fontColor=#333333;" value="&lt;font face=&quot;Times New Roman&quot;&gt;PN Baseline&lt;/font&gt;" vertex="1">
-          <mxGeometry height="41" width="93" x="33.25" as="geometry" />
-        </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-25" parent="lMhVD1ArkaaKOvsgzZNi-26" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="\(a_{PN} = N |\dot{R}| \dot{q}\)" vertex="1">
-          <mxGeometry height="30" width="159.5" y="11" as="geometry" />
-        </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-167" connectable="0" parent="1" style="group" value="" vertex="1">
           <mxGeometry height="135.47000000000003" width="142.5" x="351.5" y="191.53" as="geometry" />
         </mxCell>
@@ -337,6 +328,15 @@
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-195" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 16px;&quot;&gt;&lt;i style=&quot;&quot;&gt;u&lt;/i&gt;&lt;sub style=&quot;&quot;&gt;t&lt;/sub&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="60" x="770" y="191.53" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-196" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="41" width="93.07999999999998" x="376.25" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-24" parent="lMhVD1ArkaaKOvsgzZNi-196" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#666666;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#f5f5f5;fontColor=#333333;" value="&lt;font face=&quot;Times New Roman&quot;&gt;PN Baseline&lt;/font&gt;" vertex="1">
+          <mxGeometry height="41" width="93" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-25" parent="lMhVD1ArkaaKOvsgzZNi-196" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="\(a_{PN} = N |\dot{R}| \dot{q}\)" vertex="1">
+          <mxGeometry height="30" width="93" x="0.07999999999998408" y="11" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
