@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="DQx1RvdgRGbZVN2MaJY0">
-    <mxGraphModel dx="1172" dy="650" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="1" shadow="0">
+    <mxGraphModel dx="976" dy="542" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="1" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -399,7 +399,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-227" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=top;fillColor=#F3EEFF;strokeColor=#9673a6;strokeWidth=1.5748;arcSize=10;fontSize=14;fontFamily=Times New Roman;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;Stabilized Actor–Critic Learning&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="235" width="301" x="349" y="391" as="geometry" />
+          <mxGeometry height="258" width="422" x="315" y="391" as="geometry" />
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-228" edge="1" parent="1" source="lMhVD1ArkaaKOvsgzZNi-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.006;entryY=0.54;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lMhVD1ArkaaKOvsgzZNi-191">
           <mxGeometry relative="1" as="geometry" />
@@ -437,11 +437,50 @@
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-235" parent="lMhVD1ArkaaKOvsgzZNi-236" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="\(r_t = w_{far}(r_{res} + r_{LOS}) + r_{point} + r_{close} + r_{time} + r_{term}\)" vertex="1">
           <mxGeometry height="30" width="203.5" x="48.75" y="31" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-238" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#66B2FF;strokeWidth=1.10236;verticalAlign=top;fontFamily=Times New Roman;" value="&lt;b&gt;Experience Replay&lt;/b&gt;" vertex="1">
-          <mxGeometry height="66" width="181" x="137.29" y="436" as="geometry" />
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-240" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="66" width="142.5" x="459" y="426" as="geometry" />
         </mxCell>
-        <mxCell id="lMhVD1ArkaaKOvsgzZNi-239" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="50% uniform+ 50% PER&#xa;IS-weighted sampling" vertex="1">
-          <mxGeometry height="30" width="163" x="146.29" y="467" as="geometry" />
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-238" parent="lMhVD1ArkaaKOvsgzZNi-240" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9999FF;strokeWidth=1.10236;verticalAlign=top;fontFamily=Times New Roman;" value="&lt;b&gt;Experience Replay&lt;/b&gt;" vertex="1">
+          <mxGeometry height="66" width="142.50000000000003" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-239" parent="lMhVD1ArkaaKOvsgzZNi-240" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="50% uniform+ 50% PER&#xa;IS-weighted sampling" vertex="1">
+          <mxGeometry height="29.999999999999996" width="128.32872928176798" x="7.085635359116022" y="30.999999999999996" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-248" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="56.8" width="124" x="592" y="498.20000000000005" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-243" parent="lMhVD1ArkaaKOvsgzZNi-248" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9999FF;strokeWidth=1.10236;verticalAlign=top;fontFamily=Times New Roman;" value="&lt;b&gt;Actor&amp;nbsp;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="56.80000000000003" width="124" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-246" parent="lMhVD1ArkaaKOvsgzZNi-248" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="2–128–64–1&lt;br&gt;delayed update 1:4" vertex="1">
+          <mxGeometry height="23.89901823281909" width="104.00498320875313" x="9.997508395623422" y="26.68723702664798" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-249" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="56.8" width="124" x="345" y="498.20000000000005" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-244" parent="lMhVD1ArkaaKOvsgzZNi-249" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9999FF;strokeWidth=1.10236;verticalAlign=top;fontFamily=Times New Roman;" value="&lt;b&gt;Critic&lt;/b&gt;" vertex="1">
+          <mxGeometry height="56.80000000000003" width="124" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-247" parent="lMhVD1ArkaaKOvsgzZNi-249" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="3–128–64–1&lt;br&gt;weighted TD update" vertex="1">
+          <mxGeometry height="23.89901823281909" width="104.00498320875313" x="9.997508395623422" y="27.722861150070106" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-252" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="56.8" width="124" x="345" y="573" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-253" parent="lMhVD1ArkaaKOvsgzZNi-252" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9999FF;strokeWidth=1.10236;verticalAlign=top;fontFamily=Times New Roman;" value="&lt;b&gt;Target Networks&lt;/b&gt;" vertex="1">
+          <mxGeometry height="56.80000000000003" width="124" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-254" parent="lMhVD1ArkaaKOvsgzZNi-252" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="LQ : weighted TD error" vertex="1">
+          <mxGeometry height="23.89901823281909" width="104.00498320875313" x="9.997508395623422" y="27.722861150070106" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-255" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="56.8" width="124" x="592" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-256" parent="lMhVD1ArkaaKOvsgzZNi-255" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9999FF;strokeWidth=1.10236;verticalAlign=top;fontFamily=Times New Roman;" value="&lt;b&gt;Target Actor&amp;nbsp;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="56.80000000000003" width="124" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-257" parent="lMhVD1ArkaaKOvsgzZNi-255" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="2–128–64–1&lt;br&gt;delayed update 1:4" vertex="1">
+          <mxGeometry height="23.89901823281909" width="104.00498320875313" x="9.997508395623422" y="26.68723702664798" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
