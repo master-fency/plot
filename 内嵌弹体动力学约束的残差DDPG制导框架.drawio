@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="DQx1RvdgRGbZVN2MaJY0">
-    <mxGraphModel dx="813" dy="451" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="1" shadow="0">
+    <mxGraphModel dx="676" dy="375" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="1" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -339,7 +339,7 @@
           <mxGeometry height="30" width="93" x="0.07999999999998408" y="11" as="geometry" />
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-204" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="41" width="130" x="838" y="228.26999999999998" as="geometry" />
+          <mxGeometry height="41" width="130" x="836" y="234.96999999999997" as="geometry" />
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-201" parent="lMhVD1ArkaaKOvsgzZNi-204" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#2593A6;strokeWidth=1.10236;verticalAlign=top;spacing=-5.874003999999999;fillColor=#f5f5f5;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Target Maneuver&lt;/font&gt;" vertex="1">
           <mxGeometry height="41" width="130" as="geometry" />
@@ -355,6 +355,12 @@
         </mxCell>
         <mxCell id="lMhVD1ArkaaKOvsgzZNi-202" parent="lMhVD1ArkaaKOvsgzZNi-205" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;" value="\(\dot{a}_M = (u_t - a_M)/\tau_M\)" vertex="1">
           <mxGeometry height="30" width="110" x="12" y="11" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-206" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=1.10236;verticalAlign=top;arcSize=7;spacing=-5.874003999999999;fillColor=light-dark(#f8feff, #1d293b);strokeColor=light-dark(#2593a6, #5c79a3);" value="&lt;font face=&quot;Times New Roman&quot;&gt;Actor \(\mu_{\theta}(s_t)\)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="135.47" width="142.5" x="1007" y="140.50000000000003" as="geometry" />
+        </mxCell>
+        <mxCell id="lMhVD1ArkaaKOvsgzZNi-207" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;spacing=0;spacingLeft=-43.306999999999995;" value="&lt;ul&gt;&lt;li&gt;&lt;p style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;Variable Mass &amp;amp; Thrust&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;ISA Atmosphere&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;Aerodynamic Lookup&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;text-align: left; margin-top: 0pt; margin-bottom: 0pt; margin-left: 0in; direction: ltr; unicode-bidi: embed; word-break: normal;&quot;&gt;&lt;span style=&quot;color: rgb(21, 50, 77);&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="107.43" width="142.5" x="1007" y="153.57" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
